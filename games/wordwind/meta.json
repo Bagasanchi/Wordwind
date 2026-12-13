@@ -1,0 +1,5 @@
+{ "title": "Wordwind", "version": "1.0.0", "bg": "#ff9e7a", "scripts": ["levels.js", "game.js"],
+  "sfx": ["click","tap","chime","sparkle","thud","coin","coins","error","win","whoosh"],
+  "extra": ["SCOWL-COPYRIGHT.txt"],
+  "credits": "Word lists: derived from SCOWL by Kevin Atkinson and contributors (wordlist.aspell.net). See SCOWL-COPYRIGHT.txt.\n",
+  "font": { "name": "Nunito (Vernon Adams, Cyreal)", "file": "@fontsource/nunito/files/nunito-latin-800-normal.woff2" } }
